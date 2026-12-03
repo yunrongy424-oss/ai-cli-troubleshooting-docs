@@ -1,0 +1,30 @@
+site_name: AI CLI & IDE Troubleshooting Handbook (2026)
+site_description: Independent developer reference for debugging OpenAI Codex CLI, Google Antigravity IDE, ChatGPT session/billing errors, and AI coding plan limits.
+site_url: https://ai-cli-troubleshooting-docs.readthedocs.io/
+repo_url: https://github.com/yunrongy424-oss/ai-cli-troubleshooting-docs
+repo_name: yunrongy424-oss/ai-cli-troubleshooting-docs
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - 速查总览 (Overview): index.md
+  - OpenAI Codex CLI 排错: codex-cli-debugging.md
+  - Google Antigravity IDE 排错: antigravity-ide-debugging.md
+  - ChatGPT 会话与账单排错: chatgpt-session-and-billing-errors.md
+  - 2026 AI 编程套餐选型矩阵: ai-plan-selection-matrix.md
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
