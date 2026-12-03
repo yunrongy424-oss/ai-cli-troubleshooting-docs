@@ -26,3 +26,4 @@
 - Codex 403 / 1455 / WSL 图文详解：[OpenAI Codex 报错用不了怎么修](https://aiytw.com/guide/codex-baocuo-403-denglu-shibai-jiejue)
 - Antigravity 地区与 429 详解：[Google Antigravity（反重力）报错与卡加载排查](https://aiytw.com/guide/google-antigravity-baocuo-kalu-429-jiejue)
 - 主站首页与常见服务说明：[aiytw.com](https://aiytw.com/)
+- 配套开源排错工具与对照站：[AI 编程报错码速查（Cloudflare Pages）](https://ai-error-code-lookup.pages.dev/) · [支付拒付与 Session JSON 校验器（Netlify）](https://chatgpt-payment-session-debugger.netlify.app/) · [2026 Global AI Plans Matrix（Codeberg Pages）](https://ayai.codeberg.page/) · [GitHub Pages 中文总索引](https://yunrongy424-oss.github.io/chatgpt-plus-china-guide/)
