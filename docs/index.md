@@ -15,8 +15,10 @@
 | **OpenAI Codex** | `Phone number is required` (`/add-phone`) | 触发 Codex 短信风控，+86 号段通常无法接收 | [Codex 手机验证说明](https://aiytw.com/guide/chatgpt-zhuomian-shouji-yanzheng-zenme-guo) |
 | **Google Antigravity** | `Your current account is not eligible` | 账号关联国家与当前网络出口未同时位于支持区 | [Antigravity IDE 排错](antigravity-ide-debugging.md) |
 | **Google Antigravity** | 卡 `Setting Up Your Account` / `429 Quota Exceeded` | 需 `g.co/verifyaccount` 放行、企业/教育域限制或免费配额耗尽 | [Antigravity IDE 排错](antigravity-ide-debugging.md) |
+| **Gemini 订阅/支付** | 居住地区不匹配 / 订阅没生效 | Google 账号残留旧支付资料冲突，或跨区升级渠道不兼容 | [Google 支付资料清理教程](https://aiytw.com/guide/google-zhifu-ziliao-zenme-shanchu-gemini) · [订阅未生效排查](https://aiytw.com/guide/gemini-bei-feng-dingyue-meishengxiao-zenme-ban) |
+| **Grok / Cursor** | 充值失败 / `sso` Cookie 失效 / Cursor 权益未同步 | 误传 `cf_clearance`、Cookie 过期或账号绑定不一致 | [Grok 充值与 sso Cookie 排查](https://aiytw.com/guide/grok-chongzhi-shibai-sso-cookie-cursor-paicha) |
 | **ChatGPT Web/Billing** | `/api/auth/session` 返回 `{}` / 银行卡被拒 | 浏览器 Cookie 冲突、发卡行风控或账单地区不匹配 | [ChatGPT 会话与账单排错](chatgpt-session-and-billing-errors.md) |
-| **多平台选型** | ChatGPT Go vs Plus / Pro vs Gemini Ultra | 不同并发、生图与编程 Agent 额度差异 | [2026 AI 编程套餐选型矩阵](ai-plan-selection-matrix.md) |
+| **多平台选型** | ChatGPT Pro 100/200/500 vs Gemini 三渠道 | 不同并发、升级规则与编程 Agent 额度差异 | [2026 AI 编程套餐选型矩阵](ai-plan-selection-matrix.md) |
 
 ---
 

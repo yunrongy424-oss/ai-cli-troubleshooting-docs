@@ -10,9 +10,9 @@
 | :--- | :--- | :--- | :--- |
 | **ChatGPT Go** | 轻度日常问答与基础辅助 | 预算敏感、以文本问答为主的轻量用户 | [ChatGPT Go 与 Plus 区别](https://aiytw.com/guide/chatgpt-go-he-plus-you-shenme-qubie) |
 | **ChatGPT Plus** | 全能主力 + Codex 基础编程 + 生图 | 学生党、个人开发者、日常办公主力 | [ChatGPT Plus 国内开通与选型](https://aiytw.com/guide/chatgpt-plus-guonei-kaitong) |
-| **ChatGPT Pro** | 高并发推理与重度 Codex 工程额度 | 每天高强度写代码、频繁触顶 429 的工程师 | [ChatGPT Plus 与 Pro 深度对比](https://aiytw.com/guide/chatgpt-plus-vs-pro) |
-| **Gemini Pro / AI Ultra** | 长上下文 + Antigravity 高额度（5x / 20x） | Google 生态与 Antigravity 多文件 Agent 开发者 | [Gemini 学生认证与 Pro/Ultra 对比](https://aiytw.com/guide/gemini-xuesheng-renzheng-yu-pro-ultra-duibi) |
-| **Grok Super / Heavy** | X 平台实时信息 + 独立推理与代码辅助 | 关注海外实时动态与多模型交叉验证用户 | [Grok 会员价格与版本区别](https://aiytw.com/guide/grok-huiyuan-jiage) |
+| **ChatGPT Pro（100/200/500）** | 高并发推理与重度 Codex 工程额度 | 每天高强度写代码、频繁触顶 429 的工程师 | [ChatGPT Pro 100/200/500 怎么选与 Codex 配额](https://aiytw.com/guide/chatgpt-pro-100-200-500-zenme-xuan-codex) · [Plus vs Pro](https://aiytw.com/guide/chatgpt-plus-vs-pro) |
+| **Gemini Pro / AI Ultra** | 长上下文 + Antigravity 高额度（5x / 20x） | Google 生态与 Antigravity 多文件 Agent 开发者 | [Gemini 日区/美区/iOS 三渠道对比](https://aiytw.com/guide/gemini-riqu-meiqu-ios-daichong-quebie) · [学生认证与 Ultra 对比](https://aiytw.com/guide/gemini-xuesheng-renzheng-yu-pro-ultra-duibi) |
+| **Grok Super / Heavy** | X 平台实时信息 + 独立推理与 Cursor 权益 | 关注海外实时动态与多模型交叉验证用户 | [Grok 充值失败与 sso Cookie / Cursor 排查](https://aiytw.com/guide/grok-chongzhi-shibai-sso-cookie-cursor-paicha) · [价格对比](https://aiytw.com/guide/grok-huiyuan-jiage) |
 
 ---
 

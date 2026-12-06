@@ -39,4 +39,14 @@ Google Antigravity 会同时校验 **两个维度**：
 - **429 额度耗尽**：多文件检索、自动测试与批量重构消耗 Token 较快；临时处理可先切轻量模型并等待刷新窗口。重度工程开发建议参考 [Gemini Pro 与 Google AI Ultra（5x / 20x）对比](https://aiytw.com/guide/gemini-xuesheng-renzheng-yu-pro-ultra-duibi) 评估配额层级。
 - **Agent terminated due to error**：多由客户端版本过旧或会话凭证失效引发，建议更新至最新客户端版本后退出清缓存重登。
 
+---
+
+## 4. Gemini 订阅三渠道差异、旧支付资料清理与未生效排查
+
+如果你准备为 Google 账号升级 Gemini Pro / Google AI Ultra（5x / 20x）来解锁更高 Antigravity 配额，动手前先核对三个常见坑：
+
+1. **先清理旧 Google 支付资料避免地区冲突**：账号若残留旧付款资料（如土耳其/国区/历史锁区配置），直充日区或美区前务必先按 [Google 支付资料怎么删除？Gemini 充值前清理教程](https://aiytw.com/guide/google-zhifu-ziliao-zenme-shanchu-gemini) 彻底关闭旧资料。
+2. **按升级需求选对三渠道**：官网直充细分为 [Gemini 日区主入口](https://aiytw.com/products/gemini-rb)（可看账单、同区支持补差价升级）、[Gemini 美区直充](https://aiytw.com/products/gemini-us)（支持同区升级）与 [Gemini iOS 内购](https://aiytw.com/products/gemini-ios)（仅限免费账号、订阅期内不可升级，质保订阅 30 天），三者实时价格与权益差异见 [Gemini 日区 / 美区 / iOS 代充区别对比](https://aiytw.com/guide/gemini-riqu-meiqu-ios-daichong-quebie)。
+3. **订阅没生效或风控异常排查**：遇到付费后额度未刷新、地区不匹配或违规封号边界问题，可按 [Gemini 订阅没生效或被封怎么办？排查清单](https://aiytw.com/guide/gemini-bei-feng-dingyue-meishengxiao-zenme-ban) 逐项定位。
+
 完整中文排障清单与常见问题请见：[Google Antigravity（反重力）报错用不了怎么办？卡加载与 429 排查](https://aiytw.com/guide/google-antigravity-baocuo-kalu-429-jiejue)。
