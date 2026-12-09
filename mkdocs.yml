@@ -21,6 +21,7 @@ nav:
   - Google Antigravity IDE 排错: antigravity-ide-debugging.md
   - ChatGPT 会话与账单排错: chatgpt-session-and-billing-errors.md
   - 2026 AI 编程套餐选型矩阵: ai-plan-selection-matrix.md
+  - GPT-6.3 动态与 Codex 5小时省流: codex-quota-and-gpt6-models.md
 
 markdown_extensions:
   - tables
