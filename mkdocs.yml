@@ -22,6 +22,7 @@ nav:
   - ChatGPT 会话与账单排错: chatgpt-session-and-billing-errors.md
   - 2026 AI 编程套餐选型矩阵: ai-plan-selection-matrix.md
   - GPT-6.3 动态与 Codex 5小时省流: codex-quota-and-gpt6-models.md
+  - GPT-6.3 Astra 套餐选型与三区核对: gpt-6-3-astra-plans-and-billing.md
 
 markdown_extensions:
   - tables

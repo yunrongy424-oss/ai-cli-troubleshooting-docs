@@ -25,6 +25,7 @@
 ## 快速导航与延伸资源
 
 - 完整中文图文排错库：[aiytw.com 指南中心](https://aiytw.com/guide)
+- GPT-6.3 Astra 选档与三区实时报价：[ChatGPT代充与 GPT代充首页（aiytw.com）](https://aiytw.com/) · [购买决策指南](https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan) · [菲区/埃区/智利区对比](https://aiytw.com/guide/chatgpt-feiqu-aiqu-daichong-quebie) · [GPT-6.3 Astra 套餐选型清单](gpt-6-3-astra-plans-and-billing.md)
 - Codex 403 / 1455 / WSL 图文详解：[OpenAI Codex 报错用不了怎么修](https://aiytw.com/guide/codex-baocuo-403-denglu-shibai-jiejue)
 - Antigravity 地区与 429 详解：[Google Antigravity（反重力）报错与卡加载排查](https://aiytw.com/guide/google-antigravity-baocuo-kalu-429-jiejue)
 - 主站首页与常见服务说明：[aiytw.com](https://aiytw.com/)

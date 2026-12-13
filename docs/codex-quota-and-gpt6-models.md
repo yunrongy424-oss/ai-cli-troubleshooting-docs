@@ -1,32 +1,36 @@
-# GPT-6 Models, GPT-6.3 Rumor Fact-Check & Codex 5-Hour Quota Guide (Dec 2026)
+# GPT-6.3 Astra Official Launch, Codex Persistent Mode & 5-Hour Quota Guide (Dec 2026)
 
-This reference summarizes verified OpenAI model status as of **December 10, 2026**, explains how Codex CLI/IDE usage is metered across ChatGPT Plus and Pro tiers, and links to complete billing and setup checklists.
+This reference summarizes verified OpenAI model status as of **December 13, 2026** following the official launch of **GPT-6.3 Astra** on December 11, 2026, explains how Codex CLI/IDE usage is metered across ChatGPT Plus and Pro tiers, and links to live pricing & regional billing checklists.
 
-For the full Chinese guide hub (43 original guides covering ChatGPT Plus/Pro, Codex, Gemini, and Grok), visit [aiytw.com/guide](https://aiytw.com/guide).
-
----
-
-## 1. GPT-6.2 vs. "GPT-6.3 Astra" Community Rumors
-
-- **Current Official Flagships**: **GPT-6.2 Astra** and **GPT-6.2 Sol** (released November 17, 2026), building on the September 2026 GPT-6 Astra architecture.
-- **Unconfirmed Rumor Signals**: Between December 5 and December 9, 2026, developers spotted internal codename strings (`gpt-saffron` and `gpt-marigold`) in third-party CLI tool builds and reported faster/denser responses in Codex, alongside ambiguous X replies from OpenAI product lead Tibo (`@thsottiaux`).
-- **Official Status**: No `gpt-6.3` model card or API model ID has been published by OpenAI as of December 10, 2026. Avoid unofficial proxies claiming paid "early GPT-6.3 access."
-
-Related deep dive: [GPT-6.3 Astra & Tibo Tracking Guide](https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei).
+- Live multi-region pricing & self-service portal: [ChatGPT代充与 GPT代充实时价格首页 (aiytw.com)](https://aiytw.com/)
+- Full Chinese guide hub (43 original guides covering ChatGPT Plus/Pro, Codex, Gemini, and Grok): [aiytw.com/guide](https://aiytw.com/guide)
 
 ---
 
-## 2. ChatGPT Plus vs. Pro 100 / 200 / 500 for Codex Engineering
+## 1. GPT-6.3 Astra Official Highlights (Launched Dec 11, 2026)
 
-| Plan | Rate-Limit Structure | Codex / Work & Speed Highlights |
+- **Work / Codex Usage Boost**: Per OpenAI's official documentation ([ChatGPT Work & Codex Help Center](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)), on the same ChatGPT Plus or Pro plan at standard speed, included Work / Codex usage with **GPT-6.3 Astra** is approximately **3× GPT-6.2 Astra** (specific to Work/Codex workloads rather than a blanket multiplier across every surface).
+- **Codex Persistent Mode**: Built for long-running multi-step engineering tasks—writing tests, iterating on failing builds, and refactoring across large repositories without losing momentum.
+- **Native Audio-Video Reasoning & Front-End Quality**: Direct multimodal reasoning over dynamic video + audio streams alongside stronger UI/layout generation.
+
+Full Chinese breakdown: [GPT-6.3 Astra 正式发布亮点解析与 GPT代充选型](https://aiytw.com/guide/gpt-6-3-astra-tibo-dongtai-yuce-yu-dingyue-zhunbei).
+
+---
+
+## 2. ChatGPT Plus vs. Pro 100 / 200 / 500 for GPT-6.3 Astra & Codex
+
+| Plan | Rate-Limit Structure | Codex / Work & Persistent Mode Fit |
 | :--- | :--- | :--- |
 | **ChatGPT Go** | Basic window | Lightweight chat & writing entry tier |
-| **ChatGPT Plus** | Shared rolling **5-hour window** + weekly cap | Pools web chat, images, tools, and Codex into one shared bucket |
-| **ChatGPT Pro 100** | **No 5-hour lockout** (expanded weekly/monthly pool) | ~5× Plus capacity for consistent daily Codex work |
-| **ChatGPT Pro 200** | **No 5-hour lockout** (large weekly/monthly pool) | Larger Codex/Work headroom + **Ultrafast** mode for GPT-6.2 Sol |
-| **ChatGPT Pro 500** | **No 5-hour lockout** (~25× Plus capacity) | Full **Ultrafast** support across GPT-6 Astra & Sol |
+| **ChatGPT Plus** | Shared rolling **5-hour window** + weekly cap | Strong everyday default now that GPT-6.3 Astra gives ~3× Work/Codex headroom at standard speed |
+| **ChatGPT Pro 100** | **No 5-hour lockout** (expanded weekly/monthly pool) | ~5× Plus capacity for daily Codex refactoring without hitting mid-session cooldowns |
+| **ChatGPT Pro 200** | **No 5-hour lockout** (large weekly/monthly pool) | High-concurrency Codex / Work sessions + **Ultrafast** mode |
+| **ChatGPT Pro 500** | **No 5-hour lockout** (~25× Plus capacity) | Multi-day Persistent Mode automation and peak engineering throughput |
 
-Full comparison & live multi-region guide: [GPT-6 Models & ChatGPT Pro 100/200/500 Selection Guide](https://aiytw.com/guide/gpt-xin-moxing-pro-edu-duibi-xuanxing).
+Compare regional tiers & renewal rules:
+- [GPT代充与ChatGPT代充购买决策指南：选档、续费与质保边界](https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan)
+- [ChatGPT 菲区、埃区、智利区怎么选？Plus 与 Pro 价格对比](https://aiytw.com/guide/chatgpt-feiqu-aiqu-daichong-quebie)
+- [GPT低价代充为什么便宜？价格差异与退款边界说明](https://aiytw.com/guide/gpt-dijia-daichong)
 
 ---
 
@@ -45,6 +49,7 @@ Codex quota drains based on **reasoning duration + re-sent context size + MCP to
 - If switching back from a third-party relay and seeing `403 Forbidden` or stale provider labels, run [`codex-clean`](https://pypi.org/project/codex-clean/) (`pip install codex-clean && codex-clean --scan`) to back up and restore official endpoints while keeping `[mcp_servers.*]` intact.
 
 Related guides:
+- [GPT-6.3 Astra 套餐选型与三区代充/续费核对清单](gpt-6-3-astra-plans-and-billing.md)
 - [Codex Plugins, Skills, MCP & 5-Hour Quota Guide (zh-CN)](https://aiytw.com/guide/codex-chajian-skills-edu-shengliu-zhinan)
-- [2026 GPT Self-Service CDK & Anti-Scam Handbook (zh-CN)](https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan)
+- [GPT-6 Models & ChatGPT Pro 100/200/500 Selection Guide (zh-CN)](https://aiytw.com/guide/gpt-xin-moxing-pro-edu-duibi-xuanxing)
 - [One-Click Codex Official Reset Guide (zh-CN)](https://aiytw.com/guide/codex-huanyuan-guanfang-qingli-zhongzhuan)
