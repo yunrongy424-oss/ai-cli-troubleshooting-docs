@@ -11,18 +11,18 @@
 2. **清理站点存储**：按 `F12` → `Application` → `Storage` → `Clear site data`，彻底清理 `chatgpt.com` 与 `auth.openai.com` 缓存。
 3. **核对系统时间与出口一致性**：登录过程中切换出口会导致 CSRF / 会话校验直接失效。
 
-完整排查笔记：[ChatGPT /api/auth/session 返回空 {} 排查指南](https://aiytw.com/guide/chatgpt-api-auth-session-kong-paicha)。
+完整排查笔记：[ChatGPT /api/auth/session 返回空 {} 排查指南](https://aiytw.com/guide/chatgpt-session-token-huoqu-shibai)。
 
 ---
 
-## 2. 订阅 ChatGPT Plus 提示银行卡被拒（Card Declined）
+## 2. 订阅 ChatGPT Plus 提示银行卡被拒（Payment was not approved / Card Declined）
 
-常见报错包括 `Your card was declined`、`We are unable to authenticate your payment method`：
+常见报错包括 `Payment was not approved`、`Your card was declined`、`We are unable to authenticate your payment method`：
 - **避免短时间重复点击支付**：连续多次失败会直接抬高账号 Stripe 风控分，建议先冷却 24 小时。
 - **核对账单地址与发卡地区**：支付卡片发行地区、账单邮编与当前网络环境差异过大易触发拦截。
-- **常见稳妥替代路径**：可评估通过美区 App Store 礼品卡余额订阅（仅登录 App Store，绝不登录系统 iCloud，详见 [美区 Apple ID 安全使用指南](https://aiytw.com/guide/meiqu-apple-id-shiyong-yu-baocun)）或其他合规方式。
+- **常见稳妥替代路径**：可评估通过美区 App Store 礼品卡余额订阅（仅登录 App Store，绝不登录系统 iCloud，详见 [美区 Apple ID 安全使用指南](https://aiytw.com/guide/meiqu-apple-id-shiyong-yu-baocun)），或直接对比三区自助卡密渠道（见 [阿杨ai源头 GPT代充首页](https://aiytw.com/)、[ChatGPT 菲区/埃区/智利区价格对比](https://aiytw.com/guide/chatgpt-feiqu-aiqu-daichong-quebie) 与 [GPT代充购买决策指南](https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan)）。
 
-详细排障步骤见：[ChatGPT Plus 银行卡被拒怎么解决](https://aiytw.com/guide/chatgpt-plus-yinhangka-beiju-zenme-ban)。
+详细排障步骤见：[ChatGPT Plus 银行卡被拒怎么解决](https://aiytw.com/guide/chatgpt-plus-yinhangka-beiju-zenme-ban)（亦可参考 [ChatGPT Plus 与 Pro 怎么选](https://aiytw.com/guide/chatgpt-plus-vs-pro) 及 [自订/代充/成品号方案对比](https://aiytw.com/guide/gpt-daichong-zenme-xuan)）。
 
 ---
 
