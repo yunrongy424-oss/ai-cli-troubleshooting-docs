@@ -24,6 +24,7 @@ nav:
   - GPT-6.3 动态与 Codex 5小时省流: codex-quota-and-gpt6-models.md
   - GPT-6.3 Astra 套餐选型与三区核对: gpt-6-3-astra-plans-and-billing.md
   - AYai Codex 急救箱 v0.2.0 开源排查: ayai-codex-rescue-v020.md
+  - OpenAI Skydive 与 GPT-Ada 核查 (12-23): openai-skydive-and-gpt-ada-2026.md
 
 markdown_extensions:
   - tables

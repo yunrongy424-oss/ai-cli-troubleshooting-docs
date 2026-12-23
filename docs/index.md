@@ -18,14 +18,15 @@
 | **Gemini 订阅/支付** | 居住地区不匹配 / 订阅没生效 | Google 账号残留旧支付资料冲突，或跨区升级渠道不兼容 | [Google 支付资料清理教程](https://aiytw.com/guide/google-zhifu-ziliao-zenme-shanchu-gemini) · [订阅未生效排查](https://aiytw.com/guide/gemini-bei-feng-dingyue-meishengxiao-zenme-ban) |
 | **Grok / Cursor** | 充值失败 / `sso` Cookie 失效 / Cursor 权益未同步 | 误传 `cf_clearance`、Cookie 过期或账号绑定不一致 | [Grok 充值与 sso Cookie 排查](https://aiytw.com/guide/grok-chongzhi-shibai-sso-cookie-cursor-paicha) |
 | **ChatGPT Web/Billing** | `/api/auth/session` 返回 `{}` / 银行卡被拒 | 浏览器 Cookie 冲突、发卡行风控或账单地区不匹配 | [ChatGPT 会话与账单排错](chatgpt-session-and-billing-errors.md) |
-| **多平台选型** | ChatGPT Pro 100/200/500 vs Gemini 三渠道 | 不同并发、升级规则与编程 Agent 额度差异 | [2026 AI 编程套餐选型矩阵](ai-plan-selection-matrix.md) |
+| **OpenAI Skydive** | 免费号无额度 / Mac 无控制权限 / 桌端手机验证 | 需 Plus（限时每周 1 小时）或 Pro；Mac 开屏幕录制与辅助功能；先充 Plus 可大概率跳过手机验证 | [Skydive 与 GPT-Ada 说明](openai-skydive-and-gpt-ada-2026.md) · [主站四区图文指南](https://aiytw.com/guide/openai-skydive-mac-windows-shangshou-yu-zhifubao-dingyue-zhinan) |
+| **多平台选型** | ChatGPT Pro 100/200/500（四区含美区）vs Gemini 三渠道 | 不同并发、同区补差升级与编程 Agent 额度差异 | [2026 AI 编程套餐选型矩阵](ai-plan-selection-matrix.md) · [四区实时价对比](https://aiytw.com/guide/chatgpt-meiqu-daichong-yu-feiqu-aiqu-zhili-duibi) |
 
 ---
 
-## 快速导航与延伸资源
+## 快速导航与延伸资源（2026-12-23 更新）
 
-- 完整中文图文排错库：[aiytw.com 指南中心](https://aiytw.com/guide)
-- GPT-6.3 Astra 选档与三区实时报价：[ChatGPT代充与 GPT代充首页（aiytw.com）](https://aiytw.com/) · [购买决策指南](https://aiytw.com/guide/gpt-daichong-2026-zizhu-kami-bikeng-zhinan) · [菲区/埃区/智利区对比](https://aiytw.com/guide/chatgpt-feiqu-aiqu-daichong-quebie) · [GPT-6.3 Astra 套餐选型清单](gpt-6-3-astra-plans-and-billing.md)
+- 完整中文图文排错库（47 篇）：[aiytw.com 指南中心](https://aiytw.com/guide)
+- OpenAI Skydive & GPT-6.3 Astra 四区实时报价（菲/埃/智/美）：[阿杨ai源头首页（aiytw.com）](https://aiytw.com/) · [Skydive 双端上手指南](https://aiytw.com/guide/openai-skydive-mac-windows-shangshou-yu-zhifubao-dingyue-zhinan) · [原生美区美元专区](https://aiytw.com/products/chatgpt-plus-us) · [四区对比专稿](https://aiytw.com/guide/chatgpt-meiqu-daichong-yu-feiqu-aiqu-zhili-duibi)
 - Codex 403 / 1455 / WSL 图文详解：[OpenAI Codex 报错用不了怎么修](https://aiytw.com/guide/codex-baocuo-403-denglu-shibai-jiejue)
 - Antigravity 地区与 429 详解：[Google Antigravity（反重力）报错与卡加载排查](https://aiytw.com/guide/google-antigravity-baocuo-kalu-429-jiejue)
 - 主站首页与常见服务说明：[aiytw.com](https://aiytw.com/)
